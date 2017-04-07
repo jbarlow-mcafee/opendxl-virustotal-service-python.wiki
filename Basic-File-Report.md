@@ -18,10 +18,7 @@ with DxlClient(config) as client:
     # Invoke 'file report' method on service
     request_topic = "/opendxl-virustotal/service/vtapi/file/report"
     req = Request(request_topic)
-    MessageUtils.dict_to_json_payload(
-        req,
-        {"resource": "7657fcb7d772448a6d8504e4b20168b8"}
-    )
+    MessageUtils.dict_to_json_payload(req, {"resource": "7657fcb7d772448a6d8504e4b20168b8"})
     res = client.sync_request(req, timeout=30)
 
     if res.message_type is not Message.MESSAGE_TYPE_ERROR:
