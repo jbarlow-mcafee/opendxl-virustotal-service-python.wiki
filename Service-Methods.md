@@ -24,7 +24,7 @@ This method rescans existing files in VirusTotal's file store without resubmitti
 
 * **DXL Request Topic**
   * `/opendxl-virustotal/service/vtapi/file/rescan`
-* **Request Fields**
+* **Request Fields**  
   See VirusTotal Documentation for field details
   * `resource` : (Required, Public/Private)
   * `date` : (Optional, Private)
@@ -44,7 +44,7 @@ Retrieves an existing scan report for the specified URL(s).
 
 * **DXL Request Topic**
   * `/opendxl-virustotal/service/vtapi/url/report`
-* **Request Fields**
+* **Request Fields**  
   See VirusTotal Documentation for field details
   * `resource` : (Required, Public/Private)
   * `scan` : (Optional, Private)
@@ -61,7 +61,7 @@ This method allows URLs to be submitted for scanning.
 
 * **DXL Request Topic**
   * `/opendxl-virustotal/service/vtapi/url/scan`
-* **Request Fields**
+* **Request Fields**  
   See VirusTotal Documentation for field details
   * `url` : (Required, Public/Private)
 * **Response Fields**
