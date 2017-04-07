@@ -29,7 +29,7 @@ This method rescans existing files in VirusTotal's file store without resubmitti
   * `notify_url` : (Optional, Private)
   * `notify_changes_only` : (Optional, Private)
 * **VirusTotal Documentation**
-  * [Public API Documentation](https://www.virustotal.com/en/documentation/public-api/#getting-url-scans)
+  * [Public API Documentation](https://www.virustotal.com/en/documentation/public-api/#rescanning-files)
   * [Private API Documentation](https://www.virustotal.com/en/documentation/private-api/#rescan)
 
 ## URL Report
