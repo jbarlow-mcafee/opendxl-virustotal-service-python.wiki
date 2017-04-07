@@ -36,7 +36,7 @@ After connecting to the DXL fabric, a _request message_ is created with a topic 
 
 The next step is to set the payload of the request message. The contents of the payload include the _resource_ to report on (in this case, an MD5 hash).
 
-From the VirusTotal retrieving file scan reports documentation:
+From the VirusTotal file reports documentation:
 
 > "A md5/sha1/sha256 hash will retrieve the most recent report on a given sample. You may also specify a scan_id (sha256-timestamp as returned by the file upload API) to access a specific report. You can also specify a CSV list made up of a combination of hashes and scan_ids (up to 4 items with the standard request rate), this allows you to perform a batch request with one single call."
 
