@@ -25,19 +25,7 @@
 
 **Q:** <a name="limitexceeded">I receive an error similar to the following, "`VirusTotal error, VirusTotal API request rate limit exceeded. (204)`", when invoking a service method.</a>
 
->**A:** The following steps are generally useful for debugging the samples:
->  * Ensure the [prerequisites for the ePO DXL service](https://github.com/opendxl/opendxl-epo-service-python/wiki/Prerequisites) have been met.
->  * Switch from `ERROR` to `DEBUG` logging in the samples as shown below:
->
->     ```python
->     # Configure local logger
->     logging.getLogger().setLevel(logging.ERROR)
->     ```
->     
->     Change to:
->
->     ```python
->     # Configure local logger
->     logging.getLogger().setLevel(logging.DEBUG)
->     ```
-
+>**A:** The VirusTotal Public API is limited to 4 requests per minute.
+>  
+> See the following page for details on obtaining access to the VirusTotal Private API:
+> https://www.virustotal.com/en/faq/#api-limitation
