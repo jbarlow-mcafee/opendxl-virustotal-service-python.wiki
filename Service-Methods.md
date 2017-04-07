@@ -8,8 +8,7 @@ Retrieves an existing file scan report for the specified file(s).
 
 * **DXL Request Topic**
   * `/opendxl-virustotal/service/vtapi/file/report`
-* **Request Fields**
-  
+* **Request Fields**  
   See VirusTotal Documentation for field details
   * `resource` : (Required, Public/Private)
   * `allinfo` : (Optional, Private)
