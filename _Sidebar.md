@@ -31,3 +31,4 @@
 
 * Basic
   * [[Basic File Report Example]]
+  * [[Basic Domain Report Example]]
