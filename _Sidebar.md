@@ -9,7 +9,7 @@
 
 **Service Methods**
 
-  * [File Report](Service-Methods#filereport)
+  * [File Report](Service-Methods#file-report)
 
 **Documentation**
 
