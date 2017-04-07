@@ -12,6 +12,8 @@
   * File
     * [Report](Service-Methods#file-report)
     * [Rescan](Service-Methods#file-rescan)
+  * URL
+    * [Scan](Service-Methods#url-scan)
 
 **Documentation**
 
