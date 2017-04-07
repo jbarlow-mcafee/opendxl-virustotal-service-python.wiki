@@ -30,5 +30,4 @@
 **Examples**
 
 * Basic
-  * [[Basic Core Help Example]]
-  * [[Basic System Find Example]]
+  * [[Basic File Report Example]]
