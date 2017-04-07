@@ -6,4 +6,4 @@ To use the VirusTotal DXL Python service the following prerequisites must be sat
   * [https://opendxl.github.io/opendxl-client-python/pydoc/installation.html](https://opendxl.github.io/opendxl-client-python/pydoc/installation.html)
 * Python 2.7.9 or higher installed within a Windows or Linux environment (Python 3 is not supported at this time)
 * A valid VirusTotal API Key (See [VirusTotal Getting started](https://www.virustotal.com/en/documentation/public-api/#getting-started) for more information)
-  * The API key must be specified in the VirusTotal DXL Python service Configuration file.
+  * The API key must be specified in the VirusTotal DXL Python service configuration file.
