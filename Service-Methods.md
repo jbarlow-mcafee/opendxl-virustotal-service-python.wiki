@@ -1,5 +1,7 @@
 ## File Report
 
+Retrieves an existing file scan report for the specified file(s).
+
 * **DXL Request Topic**
   * `/opendxl-virustotal/service/vtapi/file/report`
 * **Parameters**
