@@ -13,6 +13,7 @@
     * [Report](Service-Methods#file-report)
     * [Rescan](Service-Methods#file-rescan)
   * URL
+    * [Report](Service-Methods#url-report)
     * [Scan](Service-Methods#url-scan)
 
 **Documentation**
