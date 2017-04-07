@@ -30,5 +30,5 @@
 **Examples**
 
 * Basic
-  * [File Report](Basic File Report)
-  * [Domain Report](Basic Domain Report)
+  * [File Report](Basic-File-Report)
+  * [Domain Report](Basic-Domain-Report)
