@@ -1,6 +1,8 @@
 # General FAQ
 
 * [I am having trouble running the samples, what can I do to debug them?](#debugsamples)
+* [I receive an error similar to the following, "`VirusTotal error, VirusTotal API request rate limit exceeded. (204)`", when attempting to invoke a VirusTotal service method](#limitexceeded)
+
 # General
 
 **Q:** <a name="debugsamples">I am having trouble running the samples, what can I do to debug them?</a>
