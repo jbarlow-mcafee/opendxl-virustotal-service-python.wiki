@@ -7,6 +7,13 @@
 * [Latest Release](https://github.com/opendxl/opendxl-virustotal-service-python/releases/latest)
 * [[FAQ]]
 
+**Documentation**
+
+  * [Release Documentation](https://opendxl.github.io/opendxl-virustotal-service-python/pydoc) 
+    * (Steps to install, configure, and run the service)
+  * [Docker Support](https://opendxl.github.io/opendxl-virustotal-service-python/pydoc/docker.html)
+    * (Steps to run the service in a Docker container)
+
 **Service Methods**
 
   * File
@@ -19,13 +26,6 @@
     * [Report](Service-Methods#ip-address-report)
   * Domain
     * [Report](Service-Methods#domain-report)
-
-**Documentation**
-
-  * [Release Documentation](https://opendxl.github.io/opendxl-virustotal-service-python/pydoc) 
-    * (Steps to install, configure, and run the service)
-  * [Docker Support](https://opendxl.github.io/opendxl-virustotal-service-python/pydoc/docker.html)
-    * (Steps to run the service in a Docker container)
 
 **Examples**
 
