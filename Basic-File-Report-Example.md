@@ -47,25 +47,45 @@ The final step is to perform a _synchronous request_ via the DXL fabric. If the 
 The output should appear similar to the following:
 
 ```python
-ComputerMgmt.createAgentDeploymentUrlCmd deployPath groupId [edit] [ahId]
-[fallBackAhId] [urlName] [agentVersionNumber] [agentHotFix] - Create Agent
-Deployment URL Command
-ComputerMgmt.createCustomInstallPackageCmd deployPath [ahId] [fallBackAhId] -
-Create Custom Install Package Command
-ComputerMgmt.createDefaultAgentDeploymentUrlCmd tenantId - Create Default
-Non-Editable Agent Deployment URL Command
-ComputerMgmt.createTagGroup parentTagGroupId newTagGroupName - Create a new
-subgroup under an existing tag group.
-ComputerMgmt.deleteTag tagIds [forceDelete] - Delete one or more tags.
-ComputerMgmt.deleteTagGroup tagGroupIds [deleteTags] - Delete one or more Tag
-Groups.
-ComputerMgmt.listAllTagGroups - List All Tag Groups in Tag Group Tree
-ComputerMgmt.moveTagsToTagGroup tagIds tagGroupId - Move tags to an existing tag
-group.
+{
+    "md5": "7657fcb7d772448a6d8504e4b20168b8",
+    "permalink": "https://www.virustotal.com/file/54bc950d46a0d1aa72048a17c8275743209e6c17bdacfc4cb9601c9ce3ec9a71/analysis/1491516000/",
+    "positives": 61,
+    "resource": "7657fcb7d772448a6d8504e4b20168b8",
+    "response_code": 1,
+    "scan_date": "2017-04-06 22:00:00",
+    "scan_id": "54bc950d46a0d1aa72048a17c8275743209e6c17bdacfc4cb9601c9ce3ec9a71-1491516000",
+    "scans": {
+        "ALYac": {
+            "detected": true,
+            "result": "Gen:Variant.Kazy.8782",
+            "update": "20170406",
+            "version": "1.0.1.9"
+        },
+        "AVG": {
+            "detected": true,
+            "result": "SHeur3.BNDF",
+            "update": "20170406",
+            "version": "16.0.0.4769"
+        },
 
-...
+        ...
+
+        "nProtect": {
+            "detected": true,
+            "result": "Trojan-Spy/W32.ZBot.109056.AR",
+            "update": "20170406",
+            "version": "2017-04-06.02"
+        }
+    },
+    "sha1": "84c7201f7e59cb416280fd69a2e7f2e349ec8242",
+    "sha256": "54bc950d46a0d1aa72048a17c8275743209e6c17bdacfc4cb9601c9ce3ec9a71",
+    "total": 62,
+    "verbose_msg": "Scan finished, information embedded"
+}
 ```
 
-Each remote command exposed by the particular ePO server is listed along with its associated parameters.
+The scan results from the various providers are listed.
+
 
 
