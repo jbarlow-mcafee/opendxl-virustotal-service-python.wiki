@@ -1,4 +1,3 @@
 ## File Report
 
-**DXL Request Topic** 
-`/opendxl-virustotal/service/vtapi/file/report`
+| **DXL Request Topic** | `/opendxl-virustotal/service/vtapi/file/report` |
