@@ -1,6 +1,6 @@
 [[Home]]
  
-** VirusTotal DXL Python Service**
+**VirusTotal DXL Python Service**
 
 * [[Overview]]
 * [[Prerequisites]]
@@ -10,8 +10,8 @@
 **Service Methods**
 
   * File
-   * [Report](Service-Methods#file-report)
-   * [Rescan](Service-Methods#file-rescan)
+    * [Report](Service-Methods#file-report)
+    * [Rescan](Service-Methods#file-rescan)
 
 **Documentation**
 
