@@ -3,8 +3,8 @@
 * **DXL Request Topic**
   * `/opendxl-virustotal/service/vtapi/file/report`
 * **Parameters**
-  * `resource` : See VirusTotal Documentation for details.
-  * `allinfo` : (Private) See VirusTotal Documentation for details.
+  * `resource` : (Public/Private)
+  * `allinfo` : (Optional, Private)
 * **VirusTotal Documentation**
-  * [Public](https://www.virustotal.com/en/documentation/public-api/#getting-file-scans)
-  * [Private](https://www.virustotal.com/en/documentation/private-api/#get-report)
+  * [Public API Documentation](https://www.virustotal.com/en/documentation/public-api/#getting-file-scans)
+  * [Private API Documentation](https://www.virustotal.com/en/documentation/private-api/#get-report)
