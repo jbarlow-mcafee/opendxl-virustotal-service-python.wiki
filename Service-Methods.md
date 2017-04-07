@@ -43,8 +43,8 @@ Retrieves an existing scan report for the specified URL(s).
   * `scan` : (Optional, Private)
   * `allinfo` : (Optional, Private)
 * **VirusTotal Documentation**
-  * [Public API Documentation](https://www.virustotal.com/en/documentation/public-api/#scanning-urls)
-  * [Private API Documentation](https://www.virustotal.com/en/documentation/private-api/#url-scan)
+  * [Public API Documentation](https://www.virustotal.com/en/documentation/public-api/#getting-url-scans)
+  * [Private API Documentation](https://www.virustotal.com/en/documentation/private-api/#url-report)
 
 ## URL Scan
 
