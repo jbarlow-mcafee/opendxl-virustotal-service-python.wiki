@@ -1,6 +1,6 @@
-This sample invokes and displays the results of a VirusTotal "file report" via DXL.
+This sample invokes and displays the results of a VirusTotal "domain report" via DXL.
 
-See [File Report Documentation](Service-Methods#file-report) for more details.
+See [File Report Documentation](Service-Methods#domain-report) for more details.
 
 The majority of the sample code is shown below:
 
@@ -30,13 +30,9 @@ with DxlClient(config) as client:
             request_topic, res.error_message, res.error_code)
 ```
 
-After connecting to the DXL fabric, a _request message_ is created with a topic that targets the "file report" method of the VirusTotal API DXL service.
+After connecting to the DXL fabric, a _request message_ is created with a topic that targets the "domainreport" method of the VirusTotal API DXL service.
 
-The next step is to set the payload of the request message. The contents of the payload include the _resource_ to report on (in this case, an MD5 hash).
-
-From the VirusTotal file reports documentation:
-
-> "A md5/sha1/sha256 hash will retrieve the most recent report on a given sample. You may also specify a scan_id (sha256-timestamp as returned by the file upload API) to access a specific report. You can also specify a CSV list made up of a combination of hashes and scan_ids (up to 4 items with the standard request rate), this allows you to perform a batch request with one single call."
+The next step is to set the payload of the request message. The contents of the payload include the _domain_ to report on.
 
 The final step is to perform a _synchronous request_ via the DXL fabric. If the _response message_ is not an error its contents are displayed.
 
@@ -113,7 +109,7 @@ The output should appear similar to the following:
 }
 ```
 
-The scan results from the various providers are listed.
+The received results are displayed.
 
 
 
