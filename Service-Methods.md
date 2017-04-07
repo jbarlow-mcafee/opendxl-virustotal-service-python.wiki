@@ -8,7 +8,7 @@ Retrieves an existing file scan report for the specified file(s).
 
 * **DXL Request Topic**
   * `/opendxl-virustotal/service/vtapi/file/report`
-* **Payload Fields**
+* **Request Fields**
   * `resource` : (Required, Public/Private)
   * `allinfo` : (Optional, Private)
 * **VirusTotal Documentation**
@@ -29,8 +29,22 @@ This method rescans existing files in VirusTotal's file store without resubmitti
   * `notify_url` : (Optional, Private)
   * `notify_changes_only` : (Optional, Private)
 * **VirusTotal Documentation**
-  * [Public API Documentation](https://www.virustotal.com/en/documentation/public-api/#rescanning-files)
+  * [Public API Documentation](https://www.virustotal.com/en/documentation/public-api/#getting-url-scans)
   * [Private API Documentation](https://www.virustotal.com/en/documentation/private-api/#rescan)
+
+## URL Report
+
+Retrieves an existing scan report for the specified URL(s).
+
+* **DXL Request Topic**
+  * `/opendxl-virustotal/service/vtapi/url/report`
+* **Request Fields**
+  * `resource` : (Required, Public/Private)
+  * `scan` : (Optional, Private)
+  * `allinfo` : (Optional, Private)
+* **VirusTotal Documentation**
+  * [Public API Documentation](https://www.virustotal.com/en/documentation/public-api/#scanning-urls)
+  * [Private API Documentation](https://www.virustotal.com/en/documentation/private-api/#url-scan)
 
 ## URL Scan
 
