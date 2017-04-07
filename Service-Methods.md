@@ -17,7 +17,7 @@ Retrieves an existing file scan report for the specified file(s).
 
 ## File Rescan
 
-This method rescans already existing files in VirusTotal's file store without resubmitting them.
+This method rescans existing files in VirusTotal's file store without resubmitting them.
 
 * **DXL Request Topic**
   * `/opendxl-virustotal/service/vtapi/file/report`
