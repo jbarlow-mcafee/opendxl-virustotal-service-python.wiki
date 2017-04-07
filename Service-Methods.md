@@ -11,7 +11,7 @@ Retrieves an existing file scan report for the specified file(s).
 * **Request Fields**
   * `resource` : (Required, Public/Private)
   * `allinfo` : (Optional, Private)
-  * See Virus Total Documentation for field details
+  * See VirusTotal Documentation for field details
 * **Response Fields**
   * See VirusTotal Documentation
 * **VirusTotal Documentation**
@@ -31,6 +31,7 @@ This method rescans existing files in VirusTotal's file store without resubmitti
   * `repeat` : (Optional, Private)
   * `notify_url` : (Optional, Private)
   * `notify_changes_only` : (Optional, Private)
+  * See VirusTotal Documentation for field details
 * **Response Fields**
   * See VirusTotal Documentation
 * **VirusTotal Documentation**
@@ -47,6 +48,7 @@ Retrieves an existing scan report for the specified URL(s).
   * `resource` : (Required, Public/Private)
   * `scan` : (Optional, Private)
   * `allinfo` : (Optional, Private)
+  * See VirusTotal Documentation for field details
 * **Response Fields**
   * See VirusTotal Documentation
 * **VirusTotal Documentation**
@@ -61,6 +63,7 @@ This method allows URLs to be submitted for scanning.
   * `/opendxl-virustotal/service/vtapi/url/scan`
 * **Request Fields**
   * `url` : (Required, Public/Private)
+  * See VirusTotal Documentation for field details
 * **Response Fields**
   * See VirusTotal Documentation
 * **VirusTotal Documentation**
