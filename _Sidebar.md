@@ -7,6 +7,10 @@
 * [Latest Release](https://github.com/opendxl/opendxl-virustotal-service-python/releases/latest)
 * [[FAQ]]
 
+**Service Methods**
+
+  * [File Report](Service-Method-File-Report)
+
 **Documentation**
 
   * [Release Documentation](https://opendxl.github.io/opendxl-virustotal-service-python/pydoc) 
