@@ -84,3 +84,18 @@ Retrieves a report on the specified IP address.
 * **VirusTotal Documentation**
   * [Public API Documentation](https://www.virustotal.com/en/documentation/public-api/#getting-ip-reports)
   * [Private API Documentation](https://www.virustotal.com/en/documentation/private-api/#ip-report)
+
+## Domain Report
+
+Retrieves a report on the specified domain.
+
+* **DXL Request Topic**
+  * `/opendxl-virustotal/service/vtapi/domain/report`
+* **Request Fields**  
+  (See VirusTotal Documentation for field details)
+  * `domain` : (Required, Public/Private)
+* **Response Fields**
+  * See VirusTotal Documentation
+* **VirusTotal Documentation**
+  * [Public API Documentation](https://www.virustotal.com/en/documentation/public-api/#getting-domain-reports)
+  * [Private API Documentation](https://www.virustotal.com/en/documentation/private-api/#domain-report)
