@@ -32,23 +32,6 @@ This method rescans existing files in VirusTotal's file store without resubmitti
   * [Public API Documentation](https://www.virustotal.com/en/documentation/public-api/#rescanning-files)
   * [Private API Documentation](https://www.virustotal.com/en/documentation/private-api/#rescan)
 
-## File Rescan
-
-This method rescans existing files in VirusTotal's file store without resubmitting them.
-
-* **DXL Request Topic**
-  * `/opendxl-virustotal/service/vtapi/file/rescan`
-* **Request Fields**
-  * `resource` : (Required, Public/Private)
-  * `date` : (Optional, Private)
-  * `period` : (Optional, Private)
-  * `repeat` : (Optional, Private)
-  * `notify_url` : (Optional, Private)
-  * `notify_changes_only` : (Optional, Private)
-* **VirusTotal Documentation**
-  * [Public API Documentation](https://www.virustotal.com/en/documentation/public-api/#rescanning-files)
-  * [Private API Documentation](https://www.virustotal.com/en/documentation/private-api/#rescan)
-
 ## URL Scan
 
 This method allows URLs to be submitted for scanning.
