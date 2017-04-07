@@ -10,6 +10,7 @@
 **Service Methods**
 
   * [File Report](Service-Methods#file-report)
+  * [File Rescan](Service-Methods#file-rescan)
 
 **Documentation**
 
