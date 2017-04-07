@@ -7,33 +7,28 @@ The majority of the sample code is shown below:
 ### Sample Code
 
 ```python
-# The ePO unique identifier
-EPO_UNIQUE_ID = "epo1"
-
 # Create the client
 with DxlClient(config) as client:
 
     # Connect to the fabric
     client.connect()
 
-    # Create the request
-    req = Request("/mcafee/service/epo/remote/{0}".format(EPO_UNIQUE_ID))
+    logger.info("Connected to DXL fabric.")
 
-    # Set the payload for the request (core.help remote command)
-    req.payload = \
-        json.dumps({
-            "command": "core.help",
-            "output": "verbose",
-            "params": {}
-        }).encode(encoding="utf-8")
-
-    # Send the request
-    res = client.sync_request(req)
-    if res.message_type != Message.MESSAGE_TYPE_ERROR:
-        # Display resulting payload
-        print res.payload.decode(encoding='utf-8')
+    # Invoke 'file report' method on service
+    request_topic = "/opendxl-virustotal/service/vtapi/file/report"
+    req = Request(request_topic)
+    MessageUtils.dict_to_json_payload(
+        req,
+        {"resource": "7657fcb7d772448a6d8504e4b20168b8"}
+    )
+    res = client.sync_request(req, timeout=30)
+    if res.message_type is not Message.MESSAGE_TYPE_ERROR:
+        res_dict = MessageUtils.json_payload_to_dict(res)
+        print MessageUtils.dict_to_json(res_dict, pretty_print=True)
     else:
-        print "Error: {0} ({1}) ".format(res.error_message, str(res.error_code))
+        print "Error invoking service with topic '{0}': {1} ({2})".format(
+            request_topic, res.error_message, res.error_code)
 ```
 
 After connecting to the DXL fabric, a _request message_ is created with a topic that targets the ePO DXL service including a unique identifier that is associated with the ePO server to invoke the remote command on.
