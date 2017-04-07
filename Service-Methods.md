@@ -70,3 +70,17 @@ This method allows URLs to be submitted for scanning.
   * [Public API Documentation](https://www.virustotal.com/en/documentation/public-api/#scanning-urls)
   * [Private API Documentation](https://www.virustotal.com/en/documentation/private-api/#url-scan)
 
+## IP Address Report
+
+Retrieves a report on the specified IP address.
+
+* **DXL Request Topic**
+  * `/opendxl-virustotal/service/vtapi/ip-address/report`
+* **Request Fields**  
+  (See VirusTotal Documentation for field details)
+  * `ip` : (Required, Public/Private)
+* **Response Fields**
+  * See VirusTotal Documentation
+* **VirusTotal Documentation**
+  * [Public API Documentation](https://www.virustotal.com/en/documentation/public-api/#getting-ip-reports)
+  * [Private API Documentation](https://www.virustotal.com/en/documentation/private-api/#ip-report)
