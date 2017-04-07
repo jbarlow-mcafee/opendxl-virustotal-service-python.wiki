@@ -11,6 +11,7 @@ Retrieves an existing file scan report for the specified file(s).
 * **Request Fields**
   * `resource` : (Required, Public/Private)
   * `allinfo` : (Optional, Private)
+  * See Virus Total Documentation for field details
 * **Response Fields**
   * See VirusTotal Documentation
 * **VirusTotal Documentation**
