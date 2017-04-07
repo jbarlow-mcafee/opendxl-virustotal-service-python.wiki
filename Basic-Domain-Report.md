@@ -1,6 +1,6 @@
 This sample invokes and displays the results of a VirusTotal "domain report" via DXL.
 
-See [File Report Documentation](Service-Methods#domain-report) for more details.
+See [Domain Report Documentation](Service-Methods#domain-report) for more details.
 
 The majority of the sample code is shown below:
 
