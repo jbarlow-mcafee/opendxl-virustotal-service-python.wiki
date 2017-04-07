@@ -15,6 +15,10 @@
   * URL
     * [Report](Service-Methods#url-report)
     * [Scan](Service-Methods#url-scan)
+  * IP Address
+    * [Report](Service-Methods#ip-address-report)
+  * Domain
+    * [Report](Service-Methods#domain-report)
 
 **Documentation**
 
