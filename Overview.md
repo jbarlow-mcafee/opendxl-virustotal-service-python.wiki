@@ -1,0 +1,2 @@
+The VirusTotal DXL Python service exposes access to the [VirusTotal API](https://www.virustotal.com/en/documentation/public-api/)
+via the [Data Exchange Layer](http://www.mcafee.com/us/solutions/data-exchange-layer.aspx) (DXL) fabric.
