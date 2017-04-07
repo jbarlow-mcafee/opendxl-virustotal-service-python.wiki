@@ -1,5 +1,7 @@
 This page provides details regarding the service methods that are exposed by the VirusTotal DXL Python Service. When a `DXL Request` message is received, each of these methods will invoke the corresponding VirusTotal API method (via HTTPS) and return the result as a `DXL Response` message.
 
+The VirusTotal DXL Python Service uses JSON payloads for both the `DXL Request` and `DXL Response` messages.
+
 ## File Report
 
 Retrieves an existing file scan report for the specified file(s).
