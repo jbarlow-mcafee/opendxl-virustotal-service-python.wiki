@@ -32,11 +32,15 @@ with DxlClient(config) as client:
             request_topic, res.error_message, res.error_code)
 ```
 
-After connecting to the DXL fabric, a _request message_ is created with a topic that targets the ePO DXL service including a unique identifier that is associated with the ePO server to invoke the remote command on.
+After connecting to the DXL fabric, a _request message_ is created with a topic that targets the "file report" method of the VirusTotal API DXL service.
 
-The next step is to set the _payload_ of the request message. The contents of the payload include the remote command to invoke, the output style for the ePO server response (json, xml, verbose, or terse), and any parameters for the command. In this particular case the ``core.help`` command is being invoked with an output style of ``verbose``. This particular command requires no parameters, so an empty dictionary (``dict``) is specified.
+The next step is to set the payload of the request message. The contents of the payload include the _resource_ to report on (in this case, an MD5 hash).
 
-The final step is to perform a _synchronous_ request via the DXL fabric. If the _response message_ is not an error its contents are displayed.
+From the VirusTotal retrieving file scan reports documentation:
+
+"A md5/sha1/sha256 hash will retrieve the most recent report on a given sample. You may also specify a scan_id (sha256-timestamp as returned by the file upload API) to access a specific report. You can also specify a CSV list made up of a combination of hashes and scan_ids (up to 4 items with the standard request rate), this allows you to perform a batch request with one single call."
+
+The final step is to perform a _synchronous request_ via the DXL fabric. If the _response message_ is not an error its contents are displayed.
 
 ### Output
 
