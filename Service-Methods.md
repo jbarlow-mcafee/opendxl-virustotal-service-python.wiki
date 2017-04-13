@@ -47,7 +47,7 @@ Retrieves an existing scan report for the specified URL(s).
 * **Request Fields**  
   (See VirusTotal Documentation for field details)
   * `resource` : (Required, Public/Private)
-  * `scan` : (Optional, Private)
+  * `scan` : (Optional, Public/Private)
   * `allinfo` : (Optional, Private)
 * **Response Fields**
   * See VirusTotal Documentation
